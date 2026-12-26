@@ -18,7 +18,9 @@ TwiScale — An evaluation project testing how well AI models understand Ghanaia
 - **Student Optimizer App** — Tool to help students plan, study, and stay organized
 - **Zero-Internet App** — App designed to work without internet access
 - **Arduino-based Applications** — Hardware projects using Arduino for automation and sensing
-
+_ ECosense Station
+_ Ghana360 Application
+_ Dumosor Runner Web Base Game
 ### Skills I'm Building
 `Python` `C / C++` `Arduino` `Web Development` `AI & Prompt Engineering` `Flutter`
 
