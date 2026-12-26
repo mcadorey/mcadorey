@@ -1,6 +1,6 @@
 # Bernard Adorey
 
-**Computer Engineering Student | Graphic designer | Cybersecurity | Content Creator & AI Engineer
+Computer Engineering Student | Graphic designer | Cybersecurity | Content Creator & AI Engineer
 
 I build practical technology solutions focused on real problems in Ghana and Africa.
 
@@ -11,7 +11,7 @@ Computer Engineering student
   🇬🇭 Interested in technology that works for Ghanaian languages and low-connectivity environments
 
 ### Current Focus
-**TwiScale** — An evaluation project testing how well AI models understand Ghanaian Twi across real-life scenarios including MoMo fraud detection, market bargaining, code-switching, and greetings.
+TwiScale — An evaluation project testing how well AI models understand Ghanaian Twi across real-life scenarios including MoMo fraud detection, market bargaining, code-switching, and greetings.
 
 ### Projects
 - **Banking ATM System** — Secure ATM simulation and transaction system
